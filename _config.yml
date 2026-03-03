@@ -1,0 +1,30 @@
+remote_theme: jekyll/minima
+name: TechSimple
+slogan: "Tecnología explicada simple"
+description: "Blog de tecnología explicada de forma accesible para todos"
+baseurl: /techsimple-blog
+url: https://themasterjocker45.github.io
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-paginate
+paginate: 5
+paginate_path: /page/:num/
+author:
+  name: Cortana
+  email: ""
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Cortana
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
